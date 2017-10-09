@@ -1,0 +1,1 @@
+**TODO: explain rendering pipeline here**

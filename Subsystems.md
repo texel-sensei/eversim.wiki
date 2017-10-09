@@ -2,4 +2,4 @@ Eversim is divided into multiple subsystems, each one controlling on part of the
  - [[Rendering]]
  - [[Physics]]
  - [[Input]]
- - [[System]]
+ - [[System|ecs]]
